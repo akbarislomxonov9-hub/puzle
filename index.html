@@ -1,0 +1,60 @@
+<!DOCTYPE html>
+<html lang="uz">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Mushukcha Puzzle O'yini</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <div class="game-container">
+        <div class="game-status">
+            <div>Bosqich: <span id="level-val">1</span></div>
+            <div>Tangalar: <span id="coins-val">0</span></div>
+            <div id="timer-container">
+                Vaqt: <span id="timer-val">500</span>s
+                <div id="timer-warning" class="hidden">⚠️ Vaqt tugamoqda!</div>
+            </div>
+            <button id="pause-btn">⏸️ Pauza</button>
+        </div>
+
+        <div id="puzzle-board"></div>
+    </div>
+
+    <div id="pause-screen" class="modal hidden">
+        <div class="modal-content">
+            <h2>O'yin to'xtatildi</h2>
+            <p>Dam olib bo'lgan bo'lsangiz, davom ettiring!</p>
+            <button id="resume-btn">▶️ Davom ettirish</button>
+        </div>
+    </div>
+
+    <div id="next-level-screen" class="modal hidden">
+        <div class="modal-content">
+            <h2>Ajoyib! Bosqich yakunlandi!</h2>
+            <p>Sizga 1 ta Tanga berildi! 🎉</p>
+            <button id="next-level-btn">Keyingi Bosqich</button>
+        </div>
+    </div>
+
+    <div id="win-screen" class="modal hidden">
+        <div class="modal-content">
+            <h2>Tabriklaymiz! 🎉</h2>
+            <p>Siz barcha bosqichlarni muvaffaqiyatli yakunladingiz!</p>
+            <button id="claim-prize-btn" class="hidden">Sovrinni Olish 🪙</button>
+            <button id="restart-btn">Qayta boshlash</button>
+        </div>
+    </div>
+
+    <div id="game-over-screen" class="modal hidden">
+        <div class="modal-content">
+            <h2>Vaqt tugadi! 😢</h2>
+            <p>Afsuski, ulgura olmadingiz.</p>
+            <button id="fail-restart-btn">Qaytdan urinish</button>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
